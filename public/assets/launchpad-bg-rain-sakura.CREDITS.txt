@@ -1,0 +1,12 @@
+Launchpad background video
+
+Title: 雨 樱【 Rain Sakura 】- 4K
+Type: Wallpaper Engine video wallpaper (workshop item 2970331102)
+Author (from the wallpaper's description): youtube@rainforeststudio
+Source on this PC: E:\SteamLibrary\steamapps\workshop\content\431960\2970331102\
+
+Local copies in this folder
+- launchpad-bg-rain-sakura.mp4: the original video file, byte-for-byte copy (4K, H.264 + AAC, 86.7 s)
+- launchpad-bg-rain-sakura.jpg: the first frame, used as the poster / static fallback
+
+Added for Launchpad on 2026-12-27. The Wallpaper Engine library itself was not modified.

@@ -1,0 +1,8 @@
+# 本机状态与生成物
+data/apps.json
+data/state/
+*.log
+*.bak*
+*.new.exe
+tools/*.exe
+node_modules/

@@ -57,7 +57,7 @@ powershell -ExecutionPolicy Bypass -File tools\build-catalog.ps1
 
 ## 🎁 给好友的安装包：可选安装位置，重启后仍然在（v1.2.0）
 
-Windows 10/11 x64 的好友安装包已附在 [GitHub Release · v1.2.0](https://github.com/hsy31/Launchpad/releases/tag/v1.2.0)：`启动台-雨樱好友版.exe`，59,763,200 字节，SHA-256 `FFD8BB6E528EA30DF289CC4A3B6B01BF338F9E757E9DA0047689242D74B5B5C2`。**发这一份新包即可**，它是安装器 `2026.12.28.3`、加入了安装位置选择与持久化逻辑并实际验收过的原文件。旧版 `v1.1` 的摘要 `CF7604…FFF0` 已被取代，请勿继续转发旧包。
+Windows 10/11 x64 的好友安装包已附在 [GitHub Release · v1.2.0](https://github.com/hsy31/Launchpad/releases/tag/v1.2.0)：`RainLaunchpad-Friend-v1.2.0.exe`（构建时原名 `启动台-雨樱好友版.exe`；线上附件使用英文名以便各浏览器下载），59,763,200 字节，SHA-256 `FFD8BB6E528EA30DF289CC4A3B6B01BF338F9E757E9DA0047689242D74B5B5C2`。**发这一份新包即可**，它是安装器 `2026.12.28.3`、加入了安装位置选择与持久化逻辑并实际验收过的原文件。旧版 `v1.1` 的摘要 `CF7604…FFF0` 已被取代，请勿继续转发旧包。
 
 - **以前为什么一关机就“没了”**：旧好友包只是一个“自解压后立即运行”的安装器，默认解压到 `%LOCALAPPDATA%\RainLaunchpad` 后直接打开界面，没有安装桌面 / 开始菜单入口，也没有登录自启。好友当时点开的快捷方式只是那个安装器文件；关机结束了内存里的进程，重启后自然没有东西能把它再拉起来。它缺的是安装集成，不是界面或 × 关闭逻辑。
 - **新版装了什么**：
